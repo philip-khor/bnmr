@@ -24,8 +24,9 @@ Imports: httr2,
   rlang,
   lubridate,
   assertthat,
-  arrow
-RoxygenNote: 7.2.3
+  arrow,
+  curl
+RoxygenNote: 7.3.3
 Suggests: 
     testthat,
     covr,

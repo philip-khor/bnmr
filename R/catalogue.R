@@ -11,8 +11,11 @@
 #' @noRd
 bnm_read_parquet <- function(slug, base_url = "https://data.bnm.gov.my/dataset") {
   stopifnot(is.character(slug), length(slug) == 1L, !is.na(slug), nzchar(slug))
+  url <- paste0(base_url, "/", slug, ".parquet")
   path <- tempfile(fileext = ".parquet")
   on.exit(unlink(path), add = TRUE)
-  utils::download.file(paste0(base_url, "/", slug, ".parquet"), path, mode = "wb", quiet = TRUE)
+  h <- curl::new_handle()
+  curl::handle_setheaders(h, "User-Agent" = "http://github.com/philip-khor/bnmr/")
+  curl::curl_download(url, path, handle = h, quiet = TRUE)
   arrow::read_parquet(path)
 }
