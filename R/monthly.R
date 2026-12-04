@@ -199,12 +199,23 @@ get_usd_interbank_intraday_rate <- function(date = NULL,
 get_kl_usd_reference_rate <- function(date = NULL,
                                       year = NULL,
                                       month = NULL) {
-  .get_monthly_data(
-    stub = "/kl-usd-reference-rate",
-    date = date,
-    year = year,
-    month = month
-  )
+  dat <- bnm_read_parquet("usd_reference_rate_daily")
+  if (!is_null(date)) {
+    if (!is_null(year) || !is_null(month)) {
+      warning("Date and year/month combination provided; querying based on date")
+    }
+    dat[as.character(dat$date) == as.character(date), , drop = FALSE]
+  } else if (!is_null(year)) {
+    yr <- as.integer(format(dat$date, "%Y"))
+    mo <- as.integer(format(dat$date, "%m"))
+    keep <- yr == as.integer(year)
+    if (!is_null(month)) keep <- keep & mo == as.integer(month)
+    dat[keep, , drop = FALSE]
+  } else if (!is_null(month)) {
+    stop("Please provide the year")
+  } else {
+    dat[dat$date == max(dat$date), , drop = FALSE]
+  }
 }
 
 #' Malaysia Overnight Rate - I
