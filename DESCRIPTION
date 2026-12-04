@@ -23,7 +23,8 @@ Imports: httr2,
   tidyr,
   rlang,
   lubridate,
-  assertthat
+  assertthat,
+  arrow
 RoxygenNote: 7.2.3
 Suggests: 
     testthat,
