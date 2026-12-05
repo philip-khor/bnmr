@@ -22,7 +22,6 @@ Imports: httr2,
   tibble,
   tidyr,
   rlang,
-  lubridate,
   assertthat,
   arrow,
   curl
