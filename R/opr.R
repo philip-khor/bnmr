@@ -37,21 +37,3 @@ get_opr <- function(year = NULL) {
     }
   }
 }
-
-#' Base Rates/BLR/Effective LR
-#'
-#' This endpoint has been sunset by BNM and is no longer available.
-#'
-#' @param bank_code 8 characters of SWIFT code per https://apikijangportal.bnm.gov.my/
-#' @keywords rates_and_volumes api
-#' @examples
-#' \dontrun{
-#' get_base_rate()
-#' }
-#' @export
-#' @source https://apikijangportal.bnm.gov.my/
-#'
-get_base_rate <- function(bank_code = NULL) {
-  .Defunct(msg = "get_base_rate() has been sunset: the BNM base rate API endpoint is no longer available.")
-}
-
