@@ -199,6 +199,15 @@ get_usd_interbank_intraday_rate <- function(date = NULL,
 get_kl_usd_reference_rate <- function(date = NULL,
                                       year = NULL,
                                       month = NULL) {
+  if (!is_null(date) && !grepl("^\\d{4}-\\d{2}-\\d{2}$", as.character(date))) {
+    stop("Invalid date format.")
+  }
+  if (!is_null(year) && is.na(suppressWarnings(as.integer(year)))) {
+    stop("Invalid year.")
+  }
+  if (!is_null(month) && is.na(suppressWarnings(as.integer(month)))) {
+    stop("Invalid month.")
+  }
   dat <- bnm_read_parquet("usd_reference_rate_daily")
   if (!is_null(date)) {
     if (!is_null(year) || !is_null(month)) {
