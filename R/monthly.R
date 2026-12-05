@@ -2,7 +2,7 @@
 #'
 #' @importFrom purrr map list_rbind
 #' @importFrom jsonlite flatten
-#' @importFrom rlang list2 qq_show is_scalar_integerish
+#' @importFrom rlang list2 qq_show is_scalar_integerish is_null
 #' @keywords internal
 #' @param reverse TRUE if month comes before year in API
 .get_monthly_data <- function(stub,

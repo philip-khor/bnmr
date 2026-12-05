@@ -6,8 +6,7 @@
 #' @examples
 #' bnm_api("/welcome")
 #' @noRd
-#' @importFrom httr2 request req_url_path req_url_query req_user_agent req_headers req_perform resp_check_content_type
-#' resp_is_error resp_status resp_status_desc resp_body_json
+#' @importFrom httr2 request req_url_path req_url_query req_user_agent req_headers req_perform resp_check_content_type resp_is_error resp_status resp_status_desc resp_body_json
 #' @importFrom glue glue
 #' @source https://apikijangportal.bnm.gov.my/, https://cran.r-project.org/web/packages/httr/vignettes/api-packages.html
 #'
