@@ -44,7 +44,7 @@ This is a basic example which shows you how to solve a common problem:
 
 ```{r, message = FALSE}
 library(bnmr)
-get_base_rate()
+get_kl_usd_reference_rate()
 ```
 
 ## License 
