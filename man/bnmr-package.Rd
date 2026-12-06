@@ -17,6 +17,7 @@ bnmr
 \seealso{
 Useful links:
 \itemize{
+  \item \url{https://bnmr.philipscurve.com/}
   \item \url{https://github.com/philip-khor/bnmr}
   \item Report bugs at \url{https://github.com/philip-khor/bnmr/issues}
 }
@@ -24,6 +25,11 @@ Useful links:
 }
 \author{
 \strong{Maintainer}: Philip Khor \email{pk.qa@outlook.com} (\href{https://orcid.org/0000-0002-8333-1256}{ORCID})
+
+Authors:
+\itemize{
+  \item Philip Khor \email{pk.qa@outlook.com} (\href{https://orcid.org/0000-0002-8333-1256}{ORCID})
+}
 
 }
 \keyword{internal}

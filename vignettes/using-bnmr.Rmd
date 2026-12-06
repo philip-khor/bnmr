@@ -12,40 +12,18 @@ knitr::opts_chunk$set(
 ```
 
 
-# Base rate
-
 ```{r setup}
 library(bnmr)
 library(ggplot2)
-library(tidyr)
-library(dplyr)
-library(ggbeeswarm)
-library(lubridate)
 ```
+
+## USD/MYR reference rate
 
 ```{r}
-get_base_rate() |> 
-  gather(key, val, -bank_code, -bank_name) |> 
-  mutate(key = factor(key, 
-                      levels = c("base_rate", 
-                                 "indicative_eff_lending_rate", 
-                                 "base_lending_rate", 
-                                 "base_financing_rate"))) |> 
-  ggplot() + 
-    geom_beeswarm(aes(x = key, y = val / 100, color = key)) + 
-    scale_color_discrete(guide = FALSE) + 
-    scale_y_continuous(labels = scales::percent) + 
-    labs(x = "", y = "")
+rates <- get_kl_usd_reference_rate(year = 2024)
+
+ggplot(rates, aes(x = date, y = rate)) +
+  geom_line() +
+  labs(x = "", y = "USD/MYR reference rate")
 ```
-
-## Consumer alerts
-
-
-```{r}
-# TODO: make sure output from added_date column is date
-get_consumer_alert() |> 
-  mutate(added_date = ymd(added_date)) |> 
-  ggplot(aes(x = added_date)) + geom_histogram()
-```
-
 
