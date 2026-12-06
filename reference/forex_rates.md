@@ -257,12 +257,11 @@ get_usd_interbank_intraday_rate(year = 2016, month = 2)
 #> 
 if (FALSE) get_kl_usd_reference_rate() # \dontrun{}
 get_kl_usd_reference_rate(date = "2018-01-03")
-#> $date
-#> [1] "2018-01-03"
-#> 
-#> $rate
-#> [1] 4.0236
-#> 
+#> # A tibble: 1 × 2
+#>   date        rate
+#>   <date>     <dbl>
+#> 1 2018-01-03  4.02
 get_kl_usd_reference_rate(year = 2016, month = 2)
-#> list()
+#> # A tibble: 0 × 2
+#> # ℹ 2 variables: date <date>, rate <dbl>
 ```

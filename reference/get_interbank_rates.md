@@ -2735,7 +2735,7 @@ get_interest_volume(product = "overall", year = 2016, month = 2)
 #> [1] 35150.78
 #> 
 #> [[22]]$`1_week`
-#> [1] 625
+#> [1] 3505
 #> 
 #> [[22]]$`1_month`
 #> NULL
@@ -2750,7 +2750,7 @@ get_interest_volume(product = "overall", year = 2016, month = 2)
 #> NULL
 #> 
 #> [[22]]$other
-#> [1] 209
+#> [1] 2909
 #> 
 #> 
 #> [[23]]

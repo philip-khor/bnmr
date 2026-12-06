@@ -5,8 +5,6 @@
 - [`get_usd_interbank_intraday_rate()`](https://bnmr.philipscurve.com/reference/forex_rates.md)
   [`get_kl_usd_reference_rate()`](https://bnmr.philipscurve.com/reference/forex_rates.md)
   : Interbank forex rates
-- [`get_base_rate()`](https://bnmr.philipscurve.com/reference/get_base_rate.md)
-  : Base Rates/BLR/Effective LR
 - [`get_consumer_alert()`](https://bnmr.philipscurve.com/reference/get_consumer_alert.md)
   : Financial Consumer Alert
 - [`get_daily_fx_turnover()`](https://bnmr.philipscurve.com/reference/get_daily_fx_turnover.md)

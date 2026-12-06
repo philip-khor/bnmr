@@ -42,13 +42,13 @@ get_exchange_rate()
 #> 
 #> [[1]]$rate
 #> [[1]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[1]]$rate$buying_rate
-#> [1] 4.074
+#> [1] 4.154
 #> 
 #> [[1]]$rate$selling_rate
-#> [1] 4.099
+#> [1] 4.179
 #> 
 #> [[1]]$rate$middle_rate
 #> NULL
@@ -57,20 +57,20 @@ get_exchange_rate()
 #> 
 #> [[2]]
 #> [[2]]$currency_code
-#> [1] "SGD"
+#> [1] "EUR"
 #> 
 #> [[2]]$unit
 #> [1] 1
 #> 
 #> [[2]]$rate
 #> [[2]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[2]]$rate$buying_rate
-#> [1] 3.1668
+#> [1] 4.49
 #> 
 #> [[2]]$rate$selling_rate
-#> [1] 3.2088
+#> [1] 4.535
 #> 
 #> [[2]]$rate$middle_rate
 #> NULL
@@ -86,13 +86,13 @@ get_exchange_rate()
 #> 
 #> [[3]]$rate
 #> [[3]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[3]]$rate$buying_rate
-#> [1] 2.5684
+#> [1] 2.5669
 #> 
 #> [[3]]$rate$selling_rate
-#> [1] 2.6134
+#> [1] 2.6119
 #> 
 #> [[3]]$rate$middle_rate
 #> NULL
@@ -108,13 +108,13 @@ get_exchange_rate()
 #> 
 #> [[4]]$rate
 #> [[4]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[4]]$rate$buying_rate
-#> [1] 5.4673
+#> [1] 5.3868
 #> 
 #> [[4]]$rate$selling_rate
-#> [1] 5.5173
+#> [1] 5.4368
 #> 
 #> [[4]]$rate$middle_rate
 #> NULL
@@ -123,20 +123,20 @@ get_exchange_rate()
 #> 
 #> [[5]]
 #> [[5]]$currency_code
-#> [1] "EUR"
+#> [1] "SGD"
 #> 
 #> [[5]]$unit
 #> [1] 1
 #> 
 #> [[5]]$rate
 #> [[5]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[5]]$rate$buying_rate
-#> [1] 4.6884
+#> [1] 3.1981
 #> 
 #> [[5]]$rate$selling_rate
-#> [1] 4.7334
+#> [1] 3.2401
 #> 
 #> [[5]]$rate$middle_rate
 #> NULL
@@ -145,20 +145,20 @@ get_exchange_rate()
 #> 
 #> [[6]]
 #> [[6]]$currency_code
-#> [1] "CAD"
+#> [1] "AUD"
 #> 
 #> [[6]]$unit
 #> [1] 1
 #> 
 #> [[6]]$rate
 #> [[6]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[6]]$rate$buying_rate
-#> [1] 2.8802
+#> [1] 2.737
 #> 
 #> [[6]]$rate$selling_rate
-#> [1] 2.9252
+#> [1] 2.782
 #> 
 #> [[6]]$rate$middle_rate
 #> NULL
@@ -167,20 +167,20 @@ get_exchange_rate()
 #> 
 #> [[7]]
 #> [[7]]$currency_code
-#> [1] "AUD"
+#> [1] "CAD"
 #> 
 #> [[7]]$unit
 #> [1] 1
 #> 
 #> [[7]]$rate
 #> [[7]]$rate$date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> [[7]]$rate$buying_rate
-#> [1] 2.8549
+#> [1] 2.9018
 #> 
 #> [[7]]$rate$selling_rate
-#> [1] 2.8999
+#> [1] 2.9468
 #> 
 #> [[7]]$rate$middle_rate
 #> NULL

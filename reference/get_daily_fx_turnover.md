@@ -18,9 +18,9 @@ https://apikijangportal.bnm.gov.my/
 ``` r
 get_daily_fx_turnover()
 #> $date
-#> [1] "2026-08-05"
+#> [1] "2026-12-04"
 #> 
 #> $total_sum
-#> [1] 22.17
+#> [1] 22.67
 #> 
 ```
